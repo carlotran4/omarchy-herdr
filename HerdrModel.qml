@@ -45,6 +45,7 @@ QtObject {
     activeRequest = next.shift()
     requestQueue = next
     commandBusy = true
+    commandTimeout.restart()
     commandSocket.connected = true
   }
 

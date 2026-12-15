@@ -42,7 +42,7 @@ omarchy plugin update carlotran4.herdr
 |---|---|
 | Left-click counters | Open the active-agent dashboard |
 | Middle-click counters | Focus the highest-priority agent |
-| Right-click counters | Refresh now |
+| Right-click counters | Reconnect and refresh now |
 | Click an agent | Focus that exact agent |
 | Enter in the dashboard | Focus the highest-priority agent |
 | Escape | Close the dashboard |

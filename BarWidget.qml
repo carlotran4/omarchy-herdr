@@ -142,7 +142,7 @@ Panel {
       onExited: if (root.bar) root.bar.hideTooltip(button)
       onClicked: function(mouse) {
         if (root.bar) root.bar.hideTooltip(button)
-        if (mouse.button === Qt.RightButton) model.refresh()
+        if (mouse.button === Qt.RightButton) model.reconnect()
         else if (mouse.button === Qt.MiddleButton) model.focusAttention()
         else root.toggle()
       }
